@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海洋保衛戰 - Ocean Guard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>海洋保衛戰</h1>
+        <p>提示：使用方向鍵控制，收集閃亮寶物，避開黑色廢棄物！</p>
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <span id="score">分數: 0</span>
+            <button onclick="resetGame()">重新開始</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
